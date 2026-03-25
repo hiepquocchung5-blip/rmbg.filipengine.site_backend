@@ -25,6 +25,11 @@ SECRET_KEY = 'django-insecure-6fdhqny@q(2pfo2evk*4or8&0dythtcn(p62^_yfuba(cn9$(o
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
+# Add your exact frontend domain here:
+CORS_ALLOWED_ORIGINS = [
+    "https://rmbg.filipengine.site",
+]
+
 ALLOWED_HOSTS = []
 
 
@@ -120,4 +125,4 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
-CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOW_ALL_ORIGINS = False
